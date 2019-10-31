@@ -20,6 +20,8 @@ To run react app using npm (must be in AniTracker folder, then run command): npm
 ### HTTP-Server
 This is used to run a local server for our website. Once the website is hosted online this isn't necessarily needed unless doing offline/local testing.
 
+Run this in the AniTracker folder to start server of webpage: http-server
+
 
 
 
