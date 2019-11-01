@@ -12,6 +12,7 @@
 ## Documentation of individual tools
 
 ### React
+To create a new React app/project, navigate to where you want the project folder, then run: npx create-react-app app-name-here
 To run react app using npm (must be in AniTracker folder, then run command): npm start
 
 ### Jest
