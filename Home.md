@@ -1,12 +1,10 @@
 # AniTracker Documentation
 
 ## Setup Environment (**SOME OF THESE MIGHT BE WRONG!**)
-1. Install React: npm install react
-2. Install React-Dom: npm install react-dom
-3. Install create-react-app: npm install create-react-app
-4. Install Jest (see Jest documentation below for more info): npm install jest
-5. Install HTTP-Server: npm install http-server
-
+1. Install React: `npm install react`
+2. Install create-react-app (*this might come with the installation of react*): `npm install create-react-app`
+3. Install Jest (*see Jest documentation below for more info*): `npm install jest`
+4. Need to experiment with how to clone the project to a new computer and setup environment. Initial setup is easier with create-react-app as it sets up all your dependencies. Cloning an existing project makes getting these dependencies set up a little more tricky.
 
 
 ## Documentation of individual tools
