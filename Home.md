@@ -1,6 +1,9 @@
 # AniTracker Documentation
 
 ## Setup Environment (**SOME OF THESE MIGHT BE WRONG!**)
+
+- *NOTE*: I believe you can just clone the repository, navigate to the repo's folder in your terminal, and run `npm install` to install all required dependencies!
+
 1. Install React: `npm install react`
 2. Install create-react-app (*this might come with the installation of react*): `npm install create-react-app`
 3. Install Jest (*see Jest documentation below for more info*): `npm install jest`
