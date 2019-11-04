@@ -23,6 +23,18 @@
 - [Jest Installation Documentation](http://parseobjects.com/how-to-install-jest/)
 - [Jest Usage Documentation](https://jestjs.io/)
 
+## Documentation of Development Practices
+- This project is following mostly agile practices.
+- Using user stories to track what should be developed. These are found in the projects tab of the AniTracker GitHub page.
+- User stories are prioritized using the MoSCoW method. 
+1. [M] is Must have. These are required for basic website functionality.
+2. [S] is Should have. You should have it, but the website can run basic functionality without it.
+3. [C] is Could have. You could implement these if you have time. Good to add in after all M and S are done.
+4. [W] is Want to have. These aren't essential at all and should be done last. 
+- Using test-driven development.
+- Using weekly iterations. Some iterations might be for two weeks.
+
+
 
 
 
