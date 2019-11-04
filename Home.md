@@ -16,7 +16,9 @@
 ### React
 - To create a new React app/project, navigate to where you want the project folder, then run: `npx create-react-app app-name-here`
 - To run react app using npm (must be in AniTracker folder, then run command): `npm start`
-
+1. When running `npm start` you can edit your code, save it, and watch the changes in real-time in your browser.
+- To test your React app just run the command: `npm test`
+1. While running `npm test` you can change your code and the tests will run every time you save.
 ### Jest
 - [Jest Installation Documentation](http://parseobjects.com/how-to-install-jest/)
 - [Jest Usage Documentation](https://jestjs.io/)
