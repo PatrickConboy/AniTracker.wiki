@@ -20,6 +20,7 @@
 ### Jest
 - *Jest comes preinstalled with React projects!*[Jest Installation Documentation](http://parseobjects.com/how-to-install-jest/)
 - [Jest Usage Documentation](https://jestjs.io/)
+- [Full Documentation on Jest Tools](https://flaviocopes.com/jest/)
 
 ## Documentation of Development Practices
 - This project is following mostly agile practices.
