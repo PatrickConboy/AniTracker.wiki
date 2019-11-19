@@ -2,8 +2,6 @@
 
 ## Setup Environment (**SOME OF THESE MIGHT BE WRONG!**)
 
-- *NOTE*: I believe you can just clone the repository, navigate to the repo's folder in your terminal, and run `npm install` to install all required dependencies!
-
 1. Clone repository locally.
 2. Navigate to repository in console/terminal.
 3. Run the command `npm install` to install all dependencies from package.json.
