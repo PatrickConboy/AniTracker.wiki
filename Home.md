@@ -1,6 +1,6 @@
 # AniTracker Documentation
 
-## Setup Environment (**SOME OF THESE MIGHT BE WRONG!**)
+## Setup Environment
 
 1. Clone repository locally.
 2. Navigate to repository in console/terminal.
