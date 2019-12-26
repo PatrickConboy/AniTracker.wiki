@@ -30,6 +30,7 @@
 - Then, in the file that you want to access Firebase you can use `import firebase from './firebase' 
 - Then create a database instance with `const db = firebase.firestore()`
 - Now you can use whatever commands you want on the db variable.
+- Read up further on this topic [HERE](https://firebase.google.com/docs/database/web/start)
 
 ## Documentation of Development Practices
 - This project is following mostly agile practices.
