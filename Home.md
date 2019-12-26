@@ -23,10 +23,10 @@
 - [Full Documentation on Jest Tools](https://flaviocopes.com/jest/)
 ### Firebase
 - Setting up your firebase.js file should look like the following code snippet...
-`import firebase from "firebase"`
-`const config = {credentials for Firebase database go here};`
-`firebase.initializeApp(config)`
-`export default firebase`
+- `import firebase from "firebase"`
+- `const config = {credentials for Firebase database go here};`
+- `firebase.initializeApp(config)`
+- `export default firebase`
 - Then, in the file that you want to access Firebase you can use `import firebase from './firebase' 
 - Then create a database instance with `const db = firebase.firestore()`
 - Now you can use whatever commands you want on the db variable.
