@@ -21,6 +21,10 @@
 - *Jest comes preinstalled with React projects!*[Jest Installation Documentation](http://parseobjects.com/how-to-install-jest/)
 - [Jest Usage Documentation](https://jestjs.io/)
 - [Full Documentation on Jest Tools](https://flaviocopes.com/jest/)
+### Firebase
+- Setting up your firebase.js file should look like the following code snippet...
+- `import firebase from "firebase"
+   sdfsdf`
 
 ## Documentation of Development Practices
 - This project is following mostly agile practices.
