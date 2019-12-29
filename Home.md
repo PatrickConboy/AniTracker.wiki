@@ -18,7 +18,8 @@
 - To test your React app just run the command: `npm test`
 1. While running `npm test` you can change your code and the tests will run every time you save.
 ### Jest
-- *Jest comes preinstalled with React projects!*[Jest Installation Documentation](http://parseobjects.com/how-to-install-jest/)
+- *If you used create-react-app, Jest will already be included as the base testing library! You don't need to do anything else to setup Jest!* 
+- [Jest Installation Documentation](http://parseobjects.com/how-to-install-jest/)
 - [Jest Usage Documentation](https://jestjs.io/)
 - [Full Documentation on Jest Tools](https://flaviocopes.com/jest/)
 ### Enzyme
