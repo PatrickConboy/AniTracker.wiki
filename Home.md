@@ -24,6 +24,7 @@
 - [Full Documentation on Jest Tools](https://flaviocopes.com/jest/)
 ### Enzyme
 - Just follow this guide for initial Enzyme setup and to learn how to write some basic tests: https://blog.logrocket.com/getting-started-with-enzyme-for-react-a106b58fc53b/
+- **NOTE:** in this guide where it says `npm i — save-dev enzyme enzyme-adapter-react-16` you should instead use `npm i --save-dev enzyme enzyme-adapter-react-16`
 ### Firebase
 - Setting up your firebase.js file should look like the following code snippet...
 - `import firebase from "firebase"`
