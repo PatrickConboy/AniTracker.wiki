@@ -1,5 +1,3 @@
-# AniTracker Documentation
-
 ## Setup Environment
 
 1. Clone repository locally.
