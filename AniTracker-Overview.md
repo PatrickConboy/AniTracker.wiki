@@ -1,13 +1,19 @@
 ### [NavBar](https://github.com/PatrickConboy/AniTracker/wiki/NavBar)
 The NavBar makes use of React Router and Switch to create clickable links to the various paths of our website. This is pretty straightforward when you read the code for NavBar. Nothing else is going on here.
 
+***
+
 ### [Home Page](https://github.com/PatrickConboy/AniTracker/wiki/Home-Page)
 The home page is just there to serve as a static welcome to the website. Later on, there may be functionality for creating an account and logging in put on the home page. This is considered low priority over the other basic functionalities of the website.
+
+***
 
 ### [Search Page](https://github.com/PatrickConboy/AniTracker/wiki/Search-Page)
 The search page allows our user to search the database of anime on the website. This React component makes use of Filtered Search List, outlined below, to handle the filtering and rendering of the search bar input and the list itself. 
 
 Search Page simply creates a list of anime in state and then populates this list by querying our Firebase Firestore for all the anime currently in the database. It only pulls the names though. Search Page then renders a Filtered Search List object and passes in that list of anime names.
+
+***
 
 ### [Filtered Search List](https://github.com/PatrickConboy/AniTracker/wiki/Filtered-Search-List)
 Filtered Search List takes in a list of anime names from the Search Page through it's props. It then creates a state with a "filtered" list, isSearchList set to true, isAnimePage set to false, and animeName set to an empty string.
@@ -18,10 +24,14 @@ isSearchList and isAnimePage allow us to display two different React components 
 
 animeName is simply used as a way to pass the name of the anime that was clicked on to the Anime Page React component when we set isAnimePage to true.
 
+***
+
 ### [Anime Page](https://github.com/PatrickConboy/AniTracker/wiki/Anime-Page)
 The anime page component is very simple. It takes in the name of the anime passed to it from either Anime List Page or Search Page and then queries Firestore to get all the information on that anime. All of this info is then displayed on the screen for the user to see. 
 
 There is also a button that allows the user to add this anime to their Anime List Page. 
+
+***
 
 ### [Anime List Page](https://github.com/PatrickConboy/AniTracker/wiki/Anime-List-Page)
 The Anime List Page allows the user to see their personal list of anime that they've added to the list. This allows them to track what shows they are watching, plan to watch, have dropped, etc..
