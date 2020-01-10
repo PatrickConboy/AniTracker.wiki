@@ -4,7 +4,7 @@ Here you will find the full documentation of the AniTracker project.
 
 You can see the documentation for each section of the project by clicking on the below links. 
 
-[Project and Technologies Setup](https://github.com/PatrickConboy/AniTracker/wiki/Overview-of-AniTracker-Setup-and-Technologies-Used)
+[AniTracker Project Environment and Technologies Setup](https://github.com/PatrickConboy/AniTracker/wiki/Overview-of-AniTracker-Setup-and-Technologies-Used)
 
 [AniTracker Overview](https://github.com/PatrickConboy/AniTracker/wiki/AniTracker-Overview)
 
