@@ -5,7 +5,7 @@ For testing we are using Jest and Enzyme.
 
 
 ***
-
+# Rendering and Snapshot Tests
 All of our components are being tested for proper rendering and also being compared to snapshots.
 * Using ReactDom.render() and shallow rendering from Enzyme we can test if the page is rendering correctly without failure.
 * Using renderer from `react-test-renderer` we are able to create a snapshot of our component.
@@ -14,4 +14,5 @@ All of our components are being tested for proper rendering and also being compa
 
 
 ***
+# React Functionality Tests
 Currently working on getting testing for React functionality, such as testing clickable objects and whether the clicks work as intended.
