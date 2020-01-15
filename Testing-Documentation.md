@@ -1,3 +1,4 @@
+### Testing Overview
 For testing we are using Jest and Enzyme.
 * Jest comes with the `create-react-app` package.
 * Just follow this guide for initial Enzyme setup and to learn how to write some basic tests: https://blog.logrocket.com/getting-started-with-enzyme-for-react-a106b58fc53b/
@@ -5,7 +6,7 @@ For testing we are using Jest and Enzyme.
 
 
 ***
-# Rendering and Snapshot Tests
+### Rendering and Snapshot Tests
 All of our components are being tested for proper rendering and also being compared to snapshots.
 * Using ReactDom.render() and shallow rendering from Enzyme we can test if the page is rendering correctly without failure.
 * Using renderer from `react-test-renderer` we are able to create a snapshot of our component.
@@ -14,5 +15,5 @@ All of our components are being tested for proper rendering and also being compa
 
 
 ***
-# React Functionality Tests
+### React Functionality Tests
 Currently working on getting testing for React functionality, such as testing clickable objects and whether the clicks work as intended.
