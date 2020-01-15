@@ -6,6 +6,8 @@ You can see the documentation for each section of the project by clicking on the
 
 [AniTracker Project Environment and Technologies Setup](https://github.com/PatrickConboy/AniTracker/wiki/AniTracker-Environment-and-Technologies-Setup)
 
+[Testing Documentation](https://github.com/PatrickConboy/AniTracker/wiki/Testing-Documentation)
+
 [AniTracker Overview](https://github.com/PatrickConboy/AniTracker/wiki/AniTracker-Overview)
 
 [NavBar](https://github.com/PatrickConboy/AniTracker/wiki/NavBar)
