@@ -29,14 +29,20 @@ animeName is simply used as a way to pass the name of the anime that was clicked
 ### [Anime Page](https://github.com/PatrickConboy/AniTracker/wiki/Anime-Page)
 The anime page component is very simple. It takes in the name of the anime passed to it from either Anime List Page or Search Page and then queries Firestore to get all the information on that anime. All of this info is then displayed on the screen for the user to see. 
 
-There is also a button that allows the user to add this anime to their Anime List Page. 
+There are two buttons here, add to list and remove from list.
+Add to list will push the name of that anime to Firebase and add it to the list of anime the user has added to their list.
+Remove from list will do the opposite.
+
+Later iterations will provide the option to track the number of episodes watched and the status of the show (watching, plan to watch, etc.).
 
 ***
 
 ### [Anime List Page](https://github.com/PatrickConboy/AniTracker/wiki/Anime-List-Page)
 The Anime List Page allows the user to see their personal list of anime that they've added to the list. This allows them to track what shows they are watching, plan to watch, have dropped, etc..
 
-For the first iteration on the anime name will be displayed with a button to remove it from the list. Later iterations will provide the ability to track episodes watched, the status of the show (watching, plan to watch, etc.), and set a rating for the show between 1 and 10.
+For now, this list just shows the list of shows the user has on their list.
+
+Later iterations will display the number of episodes watched, a rating of the show that the user can set, and the status of the show. These are all set on the anime page, not on this page.
 
 If they click on the name of one of the anime in the list they will be taken to that individual anime's page via the Anime Page React component. The name of the anime is passed to the Anime Page component when this happens.
 
